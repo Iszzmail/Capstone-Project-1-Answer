@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  web-app:
+    image: iszmail/dev:latest
+    ports:
+      - "80:80"
+    container_name: capstone-app
+    restart: always
